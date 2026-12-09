@@ -134,7 +134,7 @@ These notes are hosted on **GitHub Pages** and published as a searchable website
 
 👉 **[📘 DP-700 Study Notes](https://marcogrimaldi29.com/dp-700-study-notes/)**
 
-The site includes full-text search, Mermaid diagram rendering, and mobile-friendly navigation for on-the-go review.
+The site includes full-text search, Mermaid diagram rendering, and mobile-friendly navigation for on-the-go review. The [accessibility statement](.github/ACCESSIBILITY.md) explains how the site is built and checked for accessibility, and how to report a barrier.
 
 🆕 A redesigned **[DP-700 Study Notes v2](https://marcogrimaldi29.com/dp-700-study-notes-v2/)** is also available, with its source in its own **[GitHub repo](https://github.com/marcogrimaldi29/dp-700-study-notes-v2)**.
 
