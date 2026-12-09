@@ -604,4 +604,7 @@ df_windowed = (df_stream
 
 ---
 
-[← 01 — Implement & Manage an Analytics Solution](/dp-700-study-notes/01-implement-manage-analytics-solution/) | [03 — Monitor & Optimize an Analytics Solution →](/dp-700-study-notes/03-monitor-optimize-analytics-solution/)
+<nav class="page-nav" aria-label="Previous and next page">
+  <a href="/dp-700-study-notes/01-implement-manage-analytics-solution/">← 01 — Implement &amp; Manage an Analytics Solution</a>
+  <a href="/dp-700-study-notes/03-monitor-optimize-analytics-solution/">03 — Monitor &amp; Optimize an Analytics Solution →</a>
+</nav>

@@ -491,4 +491,7 @@ count2 = df_intermediate.filter(col("region") == "EU").count()
 
 ---
 
-[← 02 — Ingest & Transform Data](/dp-700-study-notes/02-ingest-transform-data/) | [04 — Quick Reference Cheatsheet →](/dp-700-study-notes/04-quick-reference-cheatsheet/)
+<nav class="page-nav" aria-label="Previous and next page">
+  <a href="/dp-700-study-notes/02-ingest-transform-data/">← 02 — Ingest &amp; Transform Data</a>
+  <a href="/dp-700-study-notes/04-quick-reference-cheatsheet/">04 — Quick Reference Cheatsheet →</a>
+</nav>
