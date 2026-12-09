@@ -488,10 +488,3 @@ count2 = df_intermediate.filter(col("region") == "EU").count()
 | Warehouse query scans too much data | I/O reduction | **Data clustering on filter columns, avoid SELECT \*** |
 | Find which item is burning capacity | CU analysis | **Fabric Capacity Metrics app** |
 | KQL-queryable run history and failure alerts for all items in a workspace | Observability | **Workspace monitoring** |
-
----
-
-<nav class="page-nav" aria-label="Previous and next page">
-  <a href="/dp-700-study-notes/02-ingest-transform-data/">← 02 — Ingest &amp; Transform Data</a>
-  <a href="/dp-700-study-notes/04-quick-reference-cheatsheet/">04 — Quick Reference Cheatsheet →</a>
-</nav>

@@ -275,10 +275,3 @@ graph TD
 | Spark join slow, small + large table | Join optimization | **Broadcast join** |
 | Too many small output files | Write optimization | **coalesce() before write** |
 | Slow KQL on historical data | Cache miss | **Extend caching policy / query acceleration** |
-
----
-
-<nav class="page-nav" aria-label="Previous and next page">
-  <a href="/dp-700-study-notes/03-monitor-optimize-analytics-solution/">← 03 — Monitor &amp; Optimize an Analytics Solution</a>
-  <a href="/dp-700-study-notes/">Back to Home →</a>
-</nav>

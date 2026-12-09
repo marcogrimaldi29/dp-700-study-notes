@@ -1,0 +1,60 @@
+{%- comment -%}
+  Previous and next page, drawn as two buttons at the top of the footer, in
+  the same style as Back to top.
+
+  The order is the sidebar's: every top-level page with a nav_order, sorted
+  by it, so adding, removing or reordering a page needs no change here. The
+  first page after the home page goes back to it as "Back to Home", and so
+  does the last page. To hide the buttons on one page, set `page_nav: false`
+  in its front matter.
+
+  To use it on another Just the Docs site:
+    1. include this file as the first line of _includes/footer_custom.html
+       (after any comments), so the buttons come right after the theme's
+       divider and before the footer banners;
+    2. copy the "Previous / next page" block and the
+       a.page-nav-link:focus-visible rule from _sass/custom/custom.scss, and
+       add .page-nav to the print rule in _includes/head_custom.html;
+    3. delete the hand-written previous/next links at the end of each page,
+       and the --- line just above them, since the theme already draws a
+       divider before the footer.
+{%- endcomment -%}
+{%- unless page.page_nav == false -%}
+{%- assign page_nav_pages = site.html_pages | where_exp: "p", "p.nav_order" | where_exp: "p", "p.nav_exclude != true" | where_exp: "p", "p.parent == nil" | sort: "nav_order" -%}
+{%- assign page_nav_index = nil -%}
+{%- for p in page_nav_pages -%}
+  {%- if p.url == page.url -%}{%- assign page_nav_index = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+{%- if page_nav_index != nil and page_nav_pages.size > 1 -%}
+  {%- assign page_nav_prev = nil -%}
+  {%- assign page_nav_next = nil -%}
+  {%- if page_nav_index > 0 -%}
+    {%- assign page_nav_i = page_nav_index | minus: 1 -%}
+    {%- assign page_nav_prev = page_nav_pages[page_nav_i] -%}
+  {%- endif -%}
+  {%- assign page_nav_i = page_nav_index | plus: 1 -%}
+  {%- if page_nav_i < page_nav_pages.size -%}
+    {%- assign page_nav_next = page_nav_pages[page_nav_i] -%}
+  {%- elsif page_nav_index > 0 -%}
+    {%- assign page_nav_next = page_nav_pages.first -%}
+  {%- endif -%}
+  {%- assign page_nav_prev_label = "Previous" -%}
+  {%- assign page_nav_next_label = "Next" -%}
+  {%- if page_nav_prev.url == "/" -%}{%- assign page_nav_prev_label = "Back to Home" -%}{%- endif -%}
+  {%- if page_nav_next.url == "/" -%}{%- assign page_nav_next_label = "Back to Home" -%}{%- endif %}
+<nav class="page-nav" aria-label="Previous and next page">
+  {%- if page_nav_prev %}
+  <a class="page-nav-link page-nav-prev" href="{{ page_nav_prev.url | relative_url }}">
+    <span class="page-nav-label"><span aria-hidden="true">← </span>{{ page_nav_prev_label }}<span class="sr-only">:</span></span>
+    <span class="page-nav-title">{{ page_nav_prev.title | escape }}</span>
+  </a>
+  {%- endif %}
+  {%- if page_nav_next %}
+  <a class="page-nav-link page-nav-next" href="{{ page_nav_next.url | relative_url }}">
+    <span class="page-nav-label">{{ page_nav_next_label }}<span class="sr-only">:</span><span aria-hidden="true"> →</span></span>
+    <span class="page-nav-title">{{ page_nav_next.title | escape }}</span>
+  </a>
+  {%- endif %}
+</nav>
+{%- endif -%}
+{%- endunless -%}
