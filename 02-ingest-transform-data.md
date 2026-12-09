@@ -601,10 +601,3 @@ df_windowed = (df_stream
 | SCD Type 2 on customer dimension | History tracking | **Delta MERGE with valid_from/valid_to** |
 | Aggregate real-time sensor data | Time-series analytics | **KQL in Eventhouse** |
 | Speed up queries on shortcut data in RTI | Performance | **Query acceleration** |
-
----
-
-<nav class="page-nav" aria-label="Previous and next page">
-  <a href="/dp-700-study-notes/01-implement-manage-analytics-solution/">← 01 — Implement &amp; Manage an Analytics Solution</a>
-  <a href="/dp-700-study-notes/03-monitor-optimize-analytics-solution/">03 — Monitor &amp; Optimize an Analytics Solution →</a>
-</nav>

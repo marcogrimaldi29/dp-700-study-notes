@@ -1,9 +1,12 @@
 {%- comment -%}
   Overrides the theme's footer_custom.html, which only renders
-  site.footer_content. That paragraph is kept at the end, below the support
-  callout, the report-an-issue banner and the Back to top button
+  site.footer_content. The previous and next page buttons
+  (_includes/page_nav.html) come first, right after the theme's divider.
+  site.footer_content is kept at the end, below the support callout, the
+  report-an-issue banner and the Back to top button
   (_includes/back_to_top.html, which replaces the theme's back_to_top link).
 {%- endcomment -%}
+{% include page_nav.html %}
 {%- comment -%} The home page has its own v2 callout, so skip the banner there. {%- endcomment -%}
 {%- unless page.url == "/" -%}
 <div class="v2-note">🆕 <strong>New version available:</strong> a redesigned <a href="https://marcogrimaldi29.com/dp-700-study-notes-v2/">DP-700 Study Notes v2</a> is live, with its source on <a href="https://github.com/marcogrimaldi29/dp-700-study-notes-v2">GitHub</a>.</div>

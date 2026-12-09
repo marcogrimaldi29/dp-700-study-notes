@@ -567,10 +567,3 @@ flowchart TD
 | Viewer must see only some lakehouse tables/rows in Spark + SQL | Data-plane security | **OneLake security role (OLS + RLS)** |
 | Same items need different source IDs in Dev/Test/Prod | Stage-specific config | **Variable library (value sets)** |
 | Schema-as-code for Warehouse | Version-controlled schema | **Database Projects** |
-
----
-
-<nav class="page-nav" aria-label="Previous and next page">
-  <a href="/dp-700-study-notes/00-fabric-prerequisites/">← 00 — Fabric Prerequisites</a>
-  <a href="/dp-700-study-notes/02-ingest-transform-data/">02 — Ingest &amp; Transform Data →</a>
-</nav>
