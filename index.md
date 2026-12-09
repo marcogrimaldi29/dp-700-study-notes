@@ -158,7 +158,7 @@ These notes are maintained by **[Marco Grimaldi](https://www.linkedin.com/in/mar
 
 📍 **Find more content at [🏠 marcogrimaldi29.com](https://marcogrimaldi29.com)**
 
-> The website is continuously updated and based on my personal study notes and experiences. If you have any feedback, suggestions, or corrections, feel free to [reach out](https://marcogrimaldi29.com/contact/)**!
+> The website is continuously updated and based on my personal study notes and experiences. If you have any feedback, suggestions, or corrections, feel free to [reach out](https://marcogrimaldi29.com/contact/)!
 
 > ⭐ If these notes helped you prepare for the DP-700, consider giving the [GitHub repo](https://github.com/marcogrimaldi29/dp-700-study-notes) a **star** — it helps others find these resources and keeps the project going!
 

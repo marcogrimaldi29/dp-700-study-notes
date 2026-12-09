@@ -278,4 +278,7 @@ flowchart LR
 
 ---
 
-[← Back to Home](/dp-700-study-notes/) | [01 — Implement & Manage an Analytics Solution →](/dp-700-study-notes/01-implement-manage-analytics-solution/)
+<nav class="page-nav" aria-label="Previous and next page">
+  <a href="/dp-700-study-notes/">← Back to Home</a>
+  <a href="/dp-700-study-notes/01-implement-manage-analytics-solution/">01 — Implement &amp; Manage an Analytics Solution →</a>
+</nav>

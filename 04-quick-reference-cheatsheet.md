@@ -123,7 +123,7 @@ graph TD
 
 ## 🔄 Lakehouse vs Warehouse — Quick Compare
 
-| | Lakehouse | Warehouse |
+| <span class="sr-only">Aspect</span> | Lakehouse | Warehouse |
 |-|-----------|-----------|
 | **Engine** | Spark (primary) + SQL Endpoint (read-only data) | T-SQL (read/write) |
 | **Format** | Delta Lake | Delta Lake |
@@ -278,4 +278,7 @@ graph TD
 
 ---
 
-[← 03 — Monitor & Optimize an Analytics Solution](/dp-700-study-notes/03-monitor-optimize-analytics-solution/) | [Back to Home →](/dp-700-study-notes/)
+<nav class="page-nav" aria-label="Previous and next page">
+  <a href="/dp-700-study-notes/03-monitor-optimize-analytics-solution/">← 03 — Monitor &amp; Optimize an Analytics Solution</a>
+  <a href="/dp-700-study-notes/">Back to Home →</a>
+</nav>

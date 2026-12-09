@@ -570,4 +570,7 @@ flowchart TD
 
 ---
 
-[← 00 — Fabric Prerequisites](/dp-700-study-notes/00-fabric-prerequisites/) | [02 — Ingest & Transform Data →](/dp-700-study-notes/02-ingest-transform-data/)
+<nav class="page-nav" aria-label="Previous and next page">
+  <a href="/dp-700-study-notes/00-fabric-prerequisites/">← 00 — Fabric Prerequisites</a>
+  <a href="/dp-700-study-notes/02-ingest-transform-data/">02 — Ingest &amp; Transform Data →</a>
+</nav>
