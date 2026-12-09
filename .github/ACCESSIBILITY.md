@@ -37,7 +37,7 @@ The first pass found these WCAG failures:
 
 Beyond WCAG, it also found a second footer landmark, an empty table header cell, the previous and next page links laid out as a table, table styling that makes some browsers drop table semantics, code line numbers read aloud before the code, and search results that weren't announced.
 
-I fixed all of them. For the second pass, I applied the fixes to all six live pages in the browser before publishing them, and repeated the check with the same pages, widths and states. axe found no violations, best-practice rules included. Every measured text now reaches at least 4.5:1, diagram lines and focus outlines reach at least 3:1, no diagram label is smaller than 12 pixels, and every box that scrolls sideways takes focus and has its own name. The published site gets the same check again once the fixes are live.
+I fixed all of them. For the second pass, I applied the fixes to all six live pages in the browser before publishing them, and repeated the check with the same pages, widths and states. axe found no violations, best-practice rules included. Every measured text now reaches at least 4.5:1, diagram lines and focus outlines reach at least 3:1, no diagram label is smaller than 12 pixels, and every box that scrolls sideways takes focus and has its own name. Once the fixes were published, I checked all six pages again on the live site at both widths, with the same result.
 
 Automated tools catch only part of what matters, so treat this as a self-assessment, not a guarantee.
 
