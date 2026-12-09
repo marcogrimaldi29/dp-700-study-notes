@@ -7,11 +7,14 @@
   //    5.8–13.5:1, and their lines 5.0–11.6:1 on the page (the theme's
   //    lines were 1.0–2.7:1). cScaleInv colours each node's underline,
   //    which matches its fill so the line disappears;
-  //  - mind map root (git0): white on #00796b, 5.3:1 (was 3.4:1).
+  //  - mind map root (git0): white on #00796b, 5.3:1 (was 3.4:1);
+  //  - pie slices use the same cScale fills, so their labels are dark too
+  //    (the theme's #ccc dropped to 1.9:1 on them).
   themeVariables: {
     edgeLabelBackground: "#3d3d3d",
     git0: "#00796b",
     gitBranchLabel0: "#ffffff",
+    pieSectionTextColor: "#1a1a1a",
     cScale1: "#80cbc4",  cScaleInv1: "#80cbc4",  cScaleLabel1: "#1a1a1a",
     cScale2: "#f4b400",  cScaleInv2: "#f4b400",  cScaleLabel2: "#1a1a1a",
     cScale3: "#90caf9",  cScaleInv3: "#90caf9",  cScaleLabel3: "#1a1a1a",

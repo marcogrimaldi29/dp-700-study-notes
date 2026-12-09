@@ -39,6 +39,8 @@ Beyond WCAG, it also found a second footer landmark, an empty table header cell,
 
 I fixed all of them. For the second pass, I applied the fixes to all six live pages in the browser before publishing them, and repeated the check with the same pages, widths and states. axe found no violations, best-practice rules included. Every measured text now reaches at least 4.5:1, diagram lines and focus outlines reach at least 3:1, no diagram label is smaller than 12 pixels, and every box that scrolls sideways takes focus and has its own name. Once the fixes were published, I checked all six pages again on the live site at both widths, with the same result.
 
+Later the same day, a check of the same fixes on the DP-600 notes found a problem this check missed: the new diagram colours also apply to the slices of the exam weights pie chart on the home page, and the light grey labels on them had dropped to 1.9:1. The slice labels are now dark, at 5.5:1 or more.
+
 Automated tools catch only part of what matters, so treat this as a self-assessment, not a guarantee.
 
 ## 💻 Supported Environments
