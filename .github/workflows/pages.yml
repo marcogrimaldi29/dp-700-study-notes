@@ -41,8 +41,10 @@ jobs:
   # ── Gets the UMAMI_WEBSITE_ID secret from GitHub Secrets and injects it into the Jekyll head template before building the site.
 
       - name: "🔑 Inject Umami website ID"
+        env:
+          UMAMI_WEBSITE_ID: ${{ secrets.UMAMI_WEBSITE_ID }}
         run: |
-          sed -i 's/UMAMI_WEBSITE_ID_PLACEHOLDER/${{ secrets.UMAMI_WEBSITE_ID }}/g' _includes/head_custom.html
+          sed -i "s/UMAMI_WEBSITE_ID_PLACEHOLDER/${UMAMI_WEBSITE_ID}/g" _includes/head_custom.html
 
       - name: "🔧 Configure GitHub Pages"
         uses: actions/configure-pages@v5
